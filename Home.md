@@ -27,7 +27,7 @@ This page will provide you with every knowledge you need to know to create a web
   It is absolutely **free of cost.** Wordpress offer free services as well as paid services.
   You can opt for a free version and get your website done.
 
- ### 
-
+ ### Steps to launch free website
+1.  Go to  "Wordpress.com"
   
 
