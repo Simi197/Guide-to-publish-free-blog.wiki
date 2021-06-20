@@ -42,7 +42,11 @@ This page will provide you with every knowledge you need to know to create a web
 
 #### 4 Enter name of your domain 
 
-  choose a domain name that reflects your work clearly 
+  choose a domain name that reflects your work clearly ![Enter your domain name ](  https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/PicsArt_06-19-07.34.56.jpg)
+
+
+   ****After entering your domain name Wordpress will show you some of its domain names which are  paid. But you do not have to fall prey for it. Simply ignore them and continue with free version.****
+
 
 
 
