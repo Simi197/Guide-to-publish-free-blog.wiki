@@ -52,6 +52,9 @@ This page will provide you with every knowledge you need to know to create a web
 
 #### 5 'My Home' page for setting up your website's Home Page appears.  You can simply follow the steps and your website will be ready in less than 10 minutes now. 
 ####  Pre-existing pages like Home, Blog , Contact , Portfolio are there. But the best part is you can add more pages and as many as you want. There are no hidden or extra charges for any new page you add.Now, start setting up your site using site set up list. As it is shown below.
+![start](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_081842.jpg)
+ #### You will see several items in the list as these are shown below . Simply follow all the instructions and move closer to your self made free blog.
+
 
  
 
