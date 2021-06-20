@@ -24,8 +24,9 @@ This page will provide you with every knowledge you need to know to create a web
   Wordpress is a very easy software which provide instant website making service . It will take you **10-15 minutes** hardly to launch a website using it.
   Set up is so easy that anyone only by following the instruction can create a website. 
  ### Cost ? 
+
   It is absolutely **free of cost.** Wordpress offer free services as well as paid services.
-  You can opt for a free version and get your website done.
+  You can opt for a free version and get your website done. There are no hidden or extra costs. 
 
  ### **Steps to launch free website**
 #### 1 **Go to  "Wordpress.com"**
@@ -47,6 +48,12 @@ This page will provide you with every knowledge you need to know to create a web
 
    ****After entering your domain name Wordpress will show you some of its domain names which are  paid. But you do not have to fall prey for it. Simply ignore them and continue with free version.****
 
+![choose free version](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/PicsArt_06-19-08.12.08.jpg)
+
+#### 5 'My Home' page for setting up your website's Home Page appears.  You can simply follow the steps and your website will be ready in less than 10 minutes now. 
+####  Pre-existing pages like Home, Blog , Contact , Portfolio are there. But the best part is you can add more pages and as many as you want. There are no hidden or extra charges for any new page you add.Now, start setting up your site using site set up list. As it is shown below.
+
+ 
 
 
 
