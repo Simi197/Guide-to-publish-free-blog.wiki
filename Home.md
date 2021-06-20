@@ -28,16 +28,24 @@ This page will provide you with every knowledge you need to know to create a web
   You can opt for a free version and get your website done.
 
  ### **Steps to launch free website**
-1.  Go to  "Wordpress.com"
+#### 1 **Go to  "Wordpress.com"**
 
-####  **Click on start your website**
+#### 2 **Click on start your website**
 
   ![start your site](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_071546.jpg)
 
-#### **Create account by filling required details. You will see the following page**
+#### 3 **Create account by filling required details. You will see the following page**
   
 
 ![fill your details](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_072908.jpg)
+
+
+#### 4 Enter name of your domain 
+
+  choose a domain name that reflects your work clearly 
+
+
+
 
 
 
