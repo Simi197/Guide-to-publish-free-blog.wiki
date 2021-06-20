@@ -17,8 +17,8 @@ This page will provide you with every knowledge you need to know to create a web
  1. Create a logo (optional)
  1. Decide the Top Navigation menu
  1. Plan your home page 
- 1. Decide the footer menu 
- 1.  Decide the Sidebar items if needed
+ 1. Decide your footer menu 
+ 1. Decide sidebar items if needed
 
  ### Time taken
   Wordpress is a very easy software which provide instant website making service . It will take you **10-15 minutes** hardly to launch a website using it.
@@ -29,5 +29,6 @@ This page will provide you with every knowledge you need to know to create a web
 
  ### Steps to launch free website
 1.  Go to  "Wordpress.com"
+1.  Click on start your website
   
 
