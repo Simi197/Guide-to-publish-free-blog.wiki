@@ -57,6 +57,11 @@ This page will provide you with every knowledge you need to know to create a web
 ![create site menu ](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_082729.jpg)
 ![update your home page](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083044.jpg)
 ![Confirm](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083220.jpg)
+![Launch your site](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083254.jpg)
+### After going through all the settings you will be given your free blog site built by Wordpress.com 
+  * Before launching your site please confirm your email address 
+ *  Then launch your free site 
+  * Create Menu 
 
 
 
