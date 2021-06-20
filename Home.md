@@ -55,6 +55,7 @@ This page will provide you with every knowledge you need to know to create a web
 ![start](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_081842.jpg)
  #### You will see several items in the list as these are shown below . Simply follow all the instructions and move closer to your self made free blog.
 ![create site menu ](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_082729.jpg)
+![update your home page](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083044.jpg)
 
 
 
