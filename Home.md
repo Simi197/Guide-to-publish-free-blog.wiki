@@ -69,6 +69,7 @@ This page will provide you with every knowledge you need to know to create a web
  These pages are , Home, Blog, Contact,Portfolio.
  At the right side of this list you will see 'Add New Page' tab.  
  Click on this tab and follow the instructions as are shown below:
+![Add new pages](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_090630.jpg)
  
 
 
