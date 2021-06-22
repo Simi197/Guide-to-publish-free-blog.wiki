@@ -92,6 +92,9 @@ This page will provide you with every knowledge you need to know to create a web
 ![blog](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083902.jpg)
 ![Use your blog ](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084015.jpg)
   #### You can now publish your content by clicking on 'Publish' tab on the right corner of your blog page.
+![publish](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084133.jpg)
+ #### And Hooray! your new and absolutely free blog is ready.
+
 
 
 
