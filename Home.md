@@ -59,9 +59,17 @@ This page will provide you with every knowledge you need to know to create a web
 ![Confirm](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083220.jpg)
 ![Launch your site](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_083254.jpg)
 ### After going through all the settings you will be given your free blog site built by Wordpress.com 
+
   * Before launching your site please confirm your email address 
  *  Then launch your free site 
   * Create Menu 
+### How to add a new page to your blog
+ At the left side of the site set up page you will see a tab named 'Page'.
+ Click on this tab. You will be shown all your pages at one place. The pages which are pre-built by Wordpress.com for your wesite to get started with.
+ These pages are , Home, Blog, Contact,Portfolio.
+ At the right side of this list you will see 'Add New Page' tab.  
+ Click on this tab and follow the instructions as are shown below:
+ 
 
 
 
