@@ -75,6 +75,12 @@ This page will provide you with every knowledge you need to know to create a web
  Tap on 'Design' tab at the left of the site set up page. 
  Then tap on customise
  Then click on Menu Bar
+![customise](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_090206.jpg)
+
+
+ #### Then you will be shown a Menus tab on the next page as it has been shown below
+
+
  
 
  
