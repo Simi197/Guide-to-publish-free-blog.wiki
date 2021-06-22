@@ -86,6 +86,9 @@ This page will provide you with every knowledge you need to know to create a web
  * Reminding you again : Verify your email address before launching the website.
 ![Launch now](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084329.jpg)
 
+ #### And finally your website is ready.
+ ![your website launched](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084457.jpg)
+#### And subsequently your Blog is also ready as you now click on 'Blog' tab.
 
 
 
