@@ -63,13 +63,19 @@ This page will provide you with every knowledge you need to know to create a web
   * Before launching your site please confirm your email address 
  *  Then launch your free site 
   * Create Menu 
-### How to add a new page to your blog
+### How to add a new page to your blog ?
  At the left side of the site set up page you will see a tab named 'Page'.
  Click on this tab. You will be shown all your pages at one place. The pages which are pre-built by Wordpress.com for your wesite to get started with.
  These pages are , Home, Blog, Contact,Portfolio.
  At the right side of this list you will see 'Add New Page' tab.  
  Click on this tab and follow the instructions as are shown below:
 ![Add new pages](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_090630.jpg)
+
+### How to create Menu for your website ?
+ Tap on 'Design' tab at the left of the site set up page. 
+ Then tap on customise
+ Then click on Menu Bar
+ 
 
  
 
