@@ -79,6 +79,12 @@ This page will provide you with every knowledge you need to know to create a web
 
 
  #### Then you will be shown a Menus tab on the next page as it has been shown below
+![Menus](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_090841.jpg)
+ #### You will be given all the options to customise your Blog like footer menu, Main headline Menu, Social Media Menu etc. 
+  You can easily build any kind of menu and you are now only one step before the final launch of your website.
+ #### Then finally launch your site.
+ * Reminding you again : Verify your email address before launching the website.
+
 
 
  
