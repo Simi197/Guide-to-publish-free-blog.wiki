@@ -94,6 +94,12 @@ This page will provide you with every knowledge you need to know to create a web
   #### You can now publish your content by clicking on 'Publish' tab on the right corner of your blog page.
 ![publish](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084133.jpg)
  #### And Hooray! your new and absolutely free blog is ready.
+![My blog](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084015.jpg)
+  
+### To know more about 'Wordpress' you can watch this youtube video.
+[How to create a free blog on wordpress?](https://youtu.be/RICGCBCyrG0)
+ 
+<div align=left><a href="https://www.youtube.com/watch?v=RICGCBCyrG0&feature=youtu.be"></a><div>
 
 
 
