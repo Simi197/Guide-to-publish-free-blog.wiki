@@ -84,6 +84,8 @@ This page will provide you with every knowledge you need to know to create a web
   You can easily build any kind of menu and you are now only one step before the final launch of your website.
  #### Then finally launch your site.
  * Reminding you again : Verify your email address before launching the website.
+![Launch now](https://github.com/Simi197/Guide-to-publish-free-blog/blob/main/IMG_20210619_084329.jpg)
+
 
 
 
