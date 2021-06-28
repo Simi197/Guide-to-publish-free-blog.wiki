@@ -5,10 +5,10 @@ To publish a blog you need to have a website first.
 This page will provide you with every knowledge you need to know to create a website.
 
 ## Table of Content
-* Essentials before publishing a blog 
-* Time taken
-* Cost 
-* Steps to launch site
+* ### Essentials before publishing a blog  
+* ### Time taken
+* ### Cost 
+* steps to launch site
 * How to add new pages to your website?
 * How to customize your Blog?
 
